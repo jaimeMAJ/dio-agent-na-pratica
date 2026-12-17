@@ -80,18 +80,23 @@ Edite este README pelo lápis, role até aqui e cole (Ctrl+V) um print de cada p
 
 _Cole o print do DIO Agent se apresentando._
 
+<img width="1457" height="580" alt="image" src="https://github.com/user-attachments/assets/6ca53745-22fb-48ff-8fb6-1d3d3c9a2bb6" />
+
 ### Estudar
 
 _Cole o print da explicação._
+<img width="1455" height="580" alt="image" src="https://github.com/user-attachments/assets/707c3116-1bbc-4f9d-9247-909bb41be8c6" />
 
 ### Praticar
 
 _Cole o print da dica que destravou você._
+> Ele me ajudou bastante nessa parte com desafios de programação.
 
 ### Planejar
 
 _Cole o print do seu plano de estudos._
+> Me deu o plano completo para eu fazer a formação de UX/UI.
 
 ### Como foi para você
 
-_Conte em poucas linhas como foi usar o DIO Agent pela primeira vez._
+Foi uma experiência ótima! 
